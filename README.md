@@ -1,304 +1,181 @@
 
-<!-- ======================================================
-     ARTIN.DEV | GITHUB PROFILE
+<!-- =====================================================
+     ARTIN.DEV — GITHUB PROFILE
+     Developer: Artin Radmoghadam
      Username: artin-rad
-     Banner: banner.png
-====================================================== -->
-
-<!-- HERO SECTION -->
+===================================================== -->
 
 <div align="center">
-
-<img src="./banner.png" width="100%" alt="ARTIN.DEV Banner"/>
-
-<br/>
 
 # ARTIN.DEV
 
-### FRONTEND DEVELOPER
+### WEB DEVELOPER | FRONTEND & PYTHON BACKEND
 
-**DREAM IN LOGIC. BUILD WITH PURPOSE.**
+**BUILD WITH LOGIC. CREATE WITH PURPOSE.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=F1C40F&center=true&vCenter=true&width=650&lines=Frontend+Developer;HTML+%26+CSS+Enthusiast;Learning+Python;Turning+Ideas+Into+Digital+Experiences;Building+My+Developer+Journey" alt="Typing Animation"/>
+<br/>
+
+<!-- ANIMATED TYPING INTRO -->
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=750&height=55&lines=Frontend+Development;Python+%26+Flask+Development;Building+Modern+Web+Applications;Turning+Ideas+Into+Code;Learn.+Build.+Improve." alt="ARTIN.DEV Typing Animation" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/followers/artin-rad?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=2EA043&labelColor=161B22" alt="Followers"/>
+<a href="https://github.com/artin-rad">
+  <img src="https://img.shields.io/badge/GitHub-artin--rad-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://t.me/artin_web">
+  <img src="https://img.shields.io/badge/Telegram-Contact-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=artin-rad&style=for-the-badge&color=F1C40F&label=PROFILE+VIEWS" alt="Profile Views"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=artin-rad&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+## 01 — ABOUT ME
 
-<div align="center">
+Hey! I'm **Artin Radmoghadam**, the developer behind **ARTIN.DEV**.
 
-## 👨‍💻 ABOUT ME
+I'm interested in web development, software engineering, and building practical digital experiences.
 
-**A DEVELOPER IN PROGRESS. A BUILDER BY NATURE.**
+My current focus is creating responsive frontend interfaces and developing backend applications with Python and Flask.
 
-</div>
+I believe in learning through building, experimenting, and improving one project at a time.
 
-Hello! I'm **Artin Radmoghadam**, the developer behind **ARTIN.DEV**.
+```python
+class Developer:
 
-I'm interested in frontend development, software engineering, modern technologies, and creating useful digital experiences.
+    def __init__(self):
+        self.name = "Artin"
+        self.brand = "ARTIN.DEV"
+        self.role = "Web Developer"
+        self.frontend = ["HTML", "CSS", "JavaScript"]
+        self.backend = ["Python", "Flask"]
+        self.database = ["MySQL"]
 
-I enjoy learning how things work, solving problems, experimenting with code, and turning ideas into real projects.
+    def mindset(self):
+        return "Learn • Build • Improve"
 
-```bash
-┌──(artin㉿artin-dev)-[~]
-└─$ whoami
 
-Artin Radmoghadam
-
-└─$ cat developer-profile.txt
-
-Name       : Artin
-Brand      : ARTIN.DEV
-Role       : Frontend Developer
-Main Focus : Web Development
-Learning   : Python
-Interests  : Software Engineering, UI/UX, Cybersecurity
-Mindset    : Learn. Build. Improve.
+me = Developer()
 ```
 
-- 💻 Focused on Frontend Development
-- 🌐 Interested in modern and responsive websites
-- 🐍 Learning Python and programming fundamentals
-- 🧠 Interested in Software Engineering and Cybersecurity
-- 🚀 Building projects and improving every day
-
 ---
 
-<!-- TECH STACK -->
+## 02 — TECH STACK
 
 <div align="center">
 
-## ⚡ TECH STACK
+### FRONTEND
 
-### TECHNOLOGIES & TOOLS
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="Frontend Technologies"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,python,vscode,pycharm&perline=5" alt="Technologies and Tools"/>
+### BACKEND
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,flask,mysql" alt="Backend Technologies"/>
 
-### CORE SKILLS
+### TOOLS & ENVIRONMENT
 
-<img src="https://img.shields.io/badge/HTML5-ADVANCED-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/CSS3-INTERMEDIATE-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/PYTHON-BEGINNER-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<br/><br/>
-
-### DEVELOPMENT ENVIRONMENT
-
-<img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/PyCharm-21D789?style=for-the-badge&logo=pycharm&logoColor=black"/>
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,git,github" alt="Development Tools"/>
 
 </div>
 
 ---
 
-<!-- LEARNING ROADMAP -->
+## 03 — WHAT I WORK WITH
 
-<div align="center">
-
-## 📚 LEARNING ROADMAP
-
-**CURRENTLY BUILDING MY DEVELOPMENT SKILLS**
-
-</div>
-
-| Technology | Current Status |
-|:---|:---|
-| HTML | Advanced |
-| CSS | Intermediate |
-| Python | Beginner |
-| JavaScript | Not Started |
-| Git | Not Started |
-| GitHub | Not Started |
-
-<div align="center">
-
-### NEXT STEPS
-
-<img src="https://img.shields.io/badge/JAVASCRIPT-NEXT_STEP-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/GIT-VERSION_CONTROL-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-ONGOING-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-
-</div>
+| Area | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript |
+| Styling | Flexbox, Grid, Bootstrap |
+| Backend | Python, Flask |
+| Database | MySQL, Flask-SQLAlchemy |
+| Real-time | Flask-SocketIO |
+| Tools | VS Code, PyCharm, GitHub |
 
 ---
 
-<!-- DEVELOPMENT FOCUS -->
+## 04 — CURRENT FOCUS
 
-<div align="center">
+I'm continuously improving my development skills.
 
-## 🎯 AREAS OF INTEREST
-
-</div>
-
-<table align="center">
-<tr>
-<td width="50%" align="center">
-
-### 🌐 FRONTEND DEVELOPMENT
-
-Modern Web Design
-
-Responsive Websites
-
-HTML & CSS
-
-UI / UX Principles
-
-</td>
-<td width="50%" align="center">
-
-### ⚙️ SOFTWARE ENGINEERING
-
-Programming Logic
-
-Python Fundamentals
-
-Clean Code
-
-Problem Solving
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-
-### 🔐 CYBERSECURITY
-
-Security Fundamentals
-
-Web Security
-
-Ethical Learning
-
-</td>
-<td width="50%" align="center">
-
-### 🚀 FUTURE GOALS
-
-Full-Stack Development
-
-Advanced Projects
-
-Creative Coding
-
-Software Engineering
-
-</td>
-</tr>
-</table>
+- Building responsive web interfaces.
+- Improving JavaScript and frontend development.
+- Developing backend applications with Flask.
+- Working with databases and SQLAlchemy.
+- Learning better software architecture and clean code.
+- Turning ideas into practical projects.
 
 ---
 
-<!-- PROJECTS -->
+## 05 — FEATURED PROJECTS
 
 <div align="center">
 
-## 🏗️ FEATURED PROJECT
-
-### PERSONAL PORTFOLIO WEBSITE
+### SELECTED WORK
 
 </div>
 
-A personal website created to introduce myself, present my skills, and establish my identity as a developer.
+This section is reserved for my best projects.
 
-**Technologies:**
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/STATUS-NOT_PUBLISHED-E67E22?style=flat-square"/>
+As I publish more repositories, I'll add them here with a short description, technologies, and source code links.
 
 <div align="center">
 
 <a href="https://github.com/artin-rad?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
+  <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<!-- GITHUB ANALYTICS -->
+## 06 — GITHUB STATISTICS
 
 <div align="center">
 
-## 📊 GITHUB ANALYTICS
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=artin-rad&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github" alt="GitHub Statistics"/>
 
-<sub>Statistics generated from public GitHub activity</sub>
-
-<br/><br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=artin-rad&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F1C40F&text_color=E6EDF3&icon_color=58A6FF&rank_icon=github" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=artin-rad&layout=compact&hide_border=true&bg_color=0D1117&title_color=F1C40F&text_color=E6EDF3&langs_count=6" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=artin-rad&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=artin-rad&hide_border=true&background=0D1117&ring=F1C40F&fire=E67E22&currStreakLabel=F1C40F&sideLabels=58A6FF&currStreakNum=FFFFFF&sideNums=2ECC71&dates=8B949E" alt="GitHub Contribution Streak"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=artin-rad&bg_color=0D1117&color=E6EDF3&line=F1C40F&point=58A6FF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=artin-rad&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-<!-- CONTACT -->
+## 07 — CONNECT
 
 <div align="center">
 
-## 🌍 CONNECT WITH ME
+I'm always interested in learning, building, and connecting with other developers.
+
+<br/>
 
 <a href="https://github.com/artin-rad">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://t.me/artin_web">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+  <img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+<a href="https://ble.ir/artin_web">
+  <img src="https://img.shields.io/badge/Bale-2EAD62?style=for-the-badge&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/BALE-@artin__web-2EAD62?style=for-the-badge" alt="Bale"/>
+### THINK. CODE. CREATE.
 
-</div>
-
----
-
-<!-- FOOTER -->
-
-<div align="center">
-
-## ✦ THE DEVELOPER MINDSET ✦
-
-### DREAM IN LOGIC. BUILD WITH PURPOSE.
-
-**KEEP LEARNING. KEEP BUILDING. KEEP EVOLVING.**
+**ONE IDEA. ONE PROJECT. ONE STEP FORWARD.**
 
 <br/>
 
 <sub>Designed & Developed by ARTIN.DEV</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
